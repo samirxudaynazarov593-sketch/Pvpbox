@@ -1,0 +1,28 @@
+settings:
+  cooldown-hours: 48
+  countdown-seconds: 60
+  event-duration-seconds: 600
+  scan-period-ticks: 20
+
+events:
+  pvpbox:
+    required-players: 15
+    radius: 20
+    center: ''
+    chest: ''
+    duration-seconds: 600
+    cooldown-until: 0
+    kills: 0
+
+  mayoq:
+    required-players: 5
+    radius: 15
+    center: ''
+    chest: ''
+    duration-seconds: 600
+    cooldown-until: 0
+    kills: 0
+
+loot:
+  pvpbox: {}
+  mayoq: {}
