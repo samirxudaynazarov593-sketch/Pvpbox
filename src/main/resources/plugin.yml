@@ -1,0 +1,21 @@
+name: SuperCraftEvents
+version: 1.0.0
+main: uz.supercraft.events.SuperCraftEvents
+api-version: '1.21'
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  pvpbox:
+    description: PvP Box event control
+    usage: /pvpbox
+    permission: supercraftevents.admin
+
+  mayoq:
+    description: Qotil Mayoq event control
+    usage: /mayoq
+    permission: supercraftevents.admin
+
+permissions:
+  supercraftevents.admin:
+    default: op
